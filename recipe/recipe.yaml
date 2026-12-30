@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: boto3-stubs
-  version: "1.45.10"
+  version: "1.45.11"
   lib_version: "${{ version | split('.post') | list | first }}"
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 33ae05c96adbdaf979ae9f5b4023a49b8edcdb4cca0d2d9d455417379430c63a
+  sha256: 1f5385f4c67281ea646ffc4747f3d2a892bfa902364bbaaf7656d7d32ca20989
 
 build:
   number: 0
